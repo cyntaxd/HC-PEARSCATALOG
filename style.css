@@ -21,6 +21,20 @@ a {
 #navleft {
     font-family: "Staatliches", sans-serif;
     font-size: 300%;
+    display: flex;
+    align-items: center;
+    gap: 0.35em;
+}
+
+#navleft img {
+    width: 1.5em;
+    height: 1.5em;
+    object-fit: contain;
+}
+
+#navleft h2 {
+    margin: 0;
+    line-height: 1;
 }
 
 #navcenter {
