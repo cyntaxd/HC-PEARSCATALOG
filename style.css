@@ -16,6 +16,7 @@ a {
     align-items: center;
     padding: 1% 2%;
     margin: 1% auto;
+    border-radius: 5px;
 }
 
 #navleft {
@@ -83,4 +84,31 @@ a {
 
 #navright a:hover {
     text-decoration: underline;
+}
+
+.header {
+    width: 90%;
+    margin: 2% auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: rgb(177, 226, 149);
+}
+
+.header-text {
+    display: flex;
+    flex-direction: column;
+    font-family: "Bungee", cursive;
+    font-size: 150%;
+    font-weight: bold;
+}
+
+.header h1, .header h4 {
+    margin: 0;
+}
+
+.header img {
+    width: 500px;
+    height: 500px;
+    object-fit: contain;
 }
