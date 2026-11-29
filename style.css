@@ -113,3 +113,23 @@ a {
     height: 500px;
     object-fit: contain;
 }
+
+.deal-slide {
+    display: none;
+    text-align: center;
+}
+
+.deal-slide.active {
+    display: block;
+}
+
+.deal-slide img {
+    width: 100%;
+    max-width: 500px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.deal-slide figcaption {
+    margin-top: 8px;
+}

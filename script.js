@@ -14,3 +14,15 @@ function weekDay () {
   document.getElementById('weekday').textContent = dayName;
 }
 weekDay();
+
+const slides = document.querySelectorAll(".deal-slide");
+let currentSlide = 0;
+
+function showSlide(index) {
+  slides[currentSlide].classList.remove("active");
+  currentSlide = (index + slides.length) % slides.length;
+  slides[currentSlide].classList.add("active");
+}
+
+document.getElementById("previous-slide").addEventListener("click", () => {showSlide(currentSlide - 1);});
+document.getElementById("next-slide").addEventListener("click", () => {showSlide(currentSlide + 1);});
