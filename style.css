@@ -114,6 +114,26 @@ a {
     object-fit: contain;
 }
 
+.deals {
+    display: flex;
+    flex-direction: column;
+}
+
+.deals button {
+    width: 140px;
+    padding: 8px 20px;
+    border: rgb(48, 102, 50) solid 2px;
+    border-radius: 6px;
+    background-color: rgb(177, 226, 149);
+    cursor: pointer;
+}
+
+.carousel-controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
 .deal-slide {
     display: none;
     text-align: center;
