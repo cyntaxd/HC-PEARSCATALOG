@@ -87,12 +87,13 @@ a {
 }
 
 .header {
-    width: 90%;
+    width: 100%;
     margin: 2% auto;
     display: flex;
     align-items: center;
     justify-content: space-around;
     background-color: rgb(177, 226, 149);
+    border-radius: 7px;
 }
 
 .header-text {

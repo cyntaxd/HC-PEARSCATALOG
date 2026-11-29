@@ -6,7 +6,6 @@ function goToPage() {
   }
 }
 
-
 const weekdays = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 function weekDay () {
   const today = new Date();
