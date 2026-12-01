@@ -19,10 +19,16 @@ const slides = document.querySelectorAll(".deal-slide");
 let currentSlide = 0;
 
 function showSlide(index) {
-  slides[currentSlide].classList.remove("active");
   currentSlide = (index + slides.length) % slides.length;
-  slides[currentSlide].classList.add("active");
+
+  slides.forEach((slide, slideIndex) => {
+    slide.classList.toggle("active", slideIndex === currentSlide);
+    slide.classList.toggle("previous", slideIndex === (currentSlide - 1 + slides.length) % slides.length);
+    slide.classList.toggle("next", slideIndex === (currentSlide + 1) % slides.length);
+  });
 }
+
+showSlide(currentSlide);
 
 document.getElementById("previous-slide").addEventListener("click", () => {showSlide(currentSlide - 1);});
 document.getElementById("next-slide").addEventListener("click", () => {showSlide(currentSlide + 1);});
