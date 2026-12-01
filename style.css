@@ -9,7 +9,7 @@ a {
 }
 
 .navigation {
-    background-color: rgb(94, 194, 132);
+    background-color: rgb(49, 184, 101);
     width: 90%;
     display: flex;
     justify-content: space-between;
@@ -114,12 +114,6 @@ a {
     object-fit: contain;
 }
 
-.dealWrap {
-    display: flex;
-    justify-content: center;
-    width: 100%;
-}
-
 .deals {
     display: flex;
     flex-direction: column;
@@ -127,6 +121,7 @@ a {
     align-items: center;
     width: 100%;
     text-align: center;
+    font-family: "Bungee";
 }
 
 .deals button {
@@ -196,5 +191,37 @@ a {
 }
 
 .deal-slide figcaption {
-    margin-top: 8px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.faq {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    width: min(90%, 900px);
+    margin: 0 auto;
+}
+
+.faq-item {
+    align-self: flex-end;
+    width: min(85%, 700px);
+    box-sizing: border-box;
+    margin-bottom: 20px; 
+    border-bottom: 1px solid #ccc; 
+    padding-bottom: 10px; 
+    background-color: rgb(177, 226, 149);
+    padding: 5px;
+    border-radius: 3px;
+}
+
+.faq-question { 
+    font-weight: bold; 
+    font-size: 18px; 
+    color: #333; 
+}
+
+.faq-answer { 
+    color: #666; 
 }
