@@ -230,3 +230,7 @@ a {
 .faq-answer { 
     color: #666; 
 }
+
+.faq-answer a {
+    font-weight: bold;
+}
