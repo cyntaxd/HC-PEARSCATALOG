@@ -6,12 +6,15 @@ function goToPage() {
   }
 }
 
-const weekdays = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+const weekdays = ['Super Sunday', 'Cyber Monday', 'Tuesday', 'Wonderful Wednesday', 'Tenacious Thursday', 'Black Friday', 'Surprise Saturday'];
 function weekDay () {
   const today = new Date();
   const dayIndex = today.getDay();
   const dayName = weekdays[dayIndex];
   document.getElementById('weekday').textContent = dayName;
+  if (dayName === "Tuesday") {
+    document.getElementById('special').textContent = "Tuesday.... have a sale i guess";
+  }
 }
 weekDay();
 

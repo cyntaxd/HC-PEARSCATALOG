@@ -10,12 +10,12 @@
         <link rel="icon" href="pear.png">
     </head>
     <body>
-        <div class="navigation">
-            <section id="navleft">
+        <section class="navigation">
+            <div id="navleft">
                 <img src="pear.png" alt="">
                 <h2>PEARS CATALOG</h2>
-            </section>
-            <section id="navcenter">
+            </div>
+            <div id="navcenter">
                 <label for="nav-select">I'm looking for... </label>
                 <select id="nav-select">
                    <option value="">Select option</option>
@@ -27,22 +27,22 @@
                    <option value="misc.html">Miscellaneous</option>
                 </select>
                 <button type="button" onclick="goToPage()">Let's go!</button>
-            </section>
-            <section id="navright">
+            </div>
+            <div id="navright">
                 <a href="contact.html">Order</a>
                 <a href="about.html">About Us</a>
-            </section>
-        </div>
+            </div>
+        </section>
 
-        <div class="header">
+        <section class="header">
             <div class="header-text">
-                <h1>Merry <span id="weekday"></span> sale!</h1>
+                <h1 id="special"><span id="weekday"></span> sale!</h1>
                 <h4>Deals available until 24:00 TODAY!!!</h4>
             </div>
             <img src="https://png.pngtree.com/png-clipart/20231115/original/pngtree-christmas-sale-sticker-banner-colorful-vector-transparent-background-image-png-image_13545060.png" alt="Christmas sale promotion">
-        </div>
+        </section>
         
-        <div class="deals">
+        <section class="deals">
             <h3>Current Special Deals! The more you buy, the more you save!</h3>
             <div class="carousel">
                 <figure class="deal-slide active">
@@ -71,13 +71,13 @@
                 <button type="button" id="previous-slide">Previous</button>
                 <button type="button" id="next-slide">Next</button>
             </div>
-        </div>
+        </section>
 
         <br>
         <br>
         <br>
 
-        <div class="faq">
+        <section class="faq">
             <h2>Commonly Asked Questions</h2>
             <details class="faq-item">
                 <summary class="faq-question">How do I go to buy these awesome deals and awesome items?!</summary>
@@ -103,15 +103,15 @@
                     Your browser does not support the audio element.
                 </audio>
             </details>
-        </div>
+        </section>
 
-        <div class="footer">
+        <section class="footer">
             <p>Pears Catalog, No Rights Reserved, Unincorporated</p>
             <div class="links">
                 <a href="contact.html">Contact us/Purchase</a>
                 <a href="about.html">About Pears Catalog</a>
             </div>
-        </div>
+        </section>
 
         <script src="script.js"></script>
     </body>
