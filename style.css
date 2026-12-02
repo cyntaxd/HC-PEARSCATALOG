@@ -1,3 +1,4 @@
+/* Global styles */
 body {
     background-color: rgb(199, 255, 166);
     color:rgb(48, 102, 50);
@@ -8,6 +9,7 @@ a {
     color: rgb(48, 102, 50);
 }
 
+/* Shared navigation */
 .navigation {
     background-color: rgb(49, 184, 101);
     width: 90%;
@@ -86,6 +88,7 @@ a {
     text-decoration: underline;
 }
 
+/* Homepage: promotion and deals carousel */
 .header {
     width: 100%;
     margin: 2% auto;
@@ -195,6 +198,7 @@ a {
     margin-bottom: 10px;
 }
 
+/* FAQ and audio player */
 .faq {
     display: flex;
     flex-direction: column;
@@ -246,3 +250,7 @@ a {
     font-weight: bold;
 }
 
+/* Footer */
+footer {
+    
+}
