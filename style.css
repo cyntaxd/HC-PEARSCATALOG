@@ -9,7 +9,7 @@ a {
     color: rgb(48, 102, 50);
 }
 
-/* Shared navigation */
+/* Navigation */
 .navigation {
     background-color: rgb(49, 184, 101);
     width: 90%;
@@ -88,7 +88,7 @@ a {
     text-decoration: underline;
 }
 
-/* Homepage: promotion and deals carousel */
+/* [INDEX] Header and Deals Promotion Carousel */
 .header {
     width: 100%;
     margin: 2% auto;
@@ -198,7 +198,7 @@ a {
     margin-bottom: 10px;
 }
 
-/* FAQ and audio player */
+/* [INDEX] FAQ and audio player */
 .faq {
     display: flex;
     flex-direction: column;
@@ -238,12 +238,12 @@ a {
 .faq-question { 
     font-weight: bold; 
     font-size: 18px; 
-    color: #333; 
+    color: #2e6b2c; 
     font-family: 'Courier New', Courier, monospace;
 }
 
 .faq-answer { 
-    color: #666; 
+    color: #538851; 
 }
 
 .faq-answer a {
@@ -251,6 +251,20 @@ a {
 }
 
 /* Footer */
-footer {
-    
+.footer {
+    background-color: rgb(177, 226, 149);
+    color:rgb(91, 116, 77);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1% 2%;
+    margin: 1% auto;
+    width: auto;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.links {
+    display: flex;
+    gap: 2.5rem;
+    font-weight: bold;
 }
