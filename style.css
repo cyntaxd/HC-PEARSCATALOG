@@ -13,9 +13,13 @@ a {
     color: rgb(48, 102, 50);
 }
 
+section {
+    margin-bottom: 3.5rem;
+}
+
 /* Navigation */
 .navigation {
-    background-color: rgb(49, 184, 101);
+    background-color: rgb(38, 167, 87);
     width: 90%;
     display: flex;
     justify-content: space-between;
@@ -210,6 +214,7 @@ a {
     justify-content: flex-start;
     width: min(90%, 900px);
     margin: 0 auto;
+    margin-bottom: 2rem;
 }
 
 .faq h2 {
@@ -272,4 +277,8 @@ a {
     display: flex;
     gap: 2.5rem;
     font-weight: bold;
+}
+
+.links :hover {
+    text-decoration: underline;
 }
