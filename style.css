@@ -218,6 +218,17 @@ a {
     background-color: rgb(177, 226, 149);
     padding: 5px;
     border-radius: 5px;
+    cursor: pointer;
+}
+
+.faq-item audio {
+    display: block;
+    width: min(100%, 420px);
+    height: 54px;
+    margin-top: 10px;
+    background-color: #8fa175;
+    border: solid 3px #768167;
+    border-radius: 4px;
 }
 
 .faq-question { 
@@ -234,3 +245,4 @@ a {
 .faq-answer a {
     font-weight: bold;
 }
+
