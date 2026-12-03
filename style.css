@@ -96,7 +96,7 @@ section {
     text-decoration: underline;
 }
 
-/* [INDEX] Header and Deals Promotion Carousel */
+/* Header */
 .header {
     width: 100%;
     margin: 2% auto;
@@ -124,6 +124,14 @@ section {
     height: 500px;
     object-fit: contain;
 }
+
+#smaller {
+    width: 300px;
+    height: 300px;
+    object-fit: contain;
+}
+
+/* [INDEX] Deals Carousel */
 
 .deals {
     display: flex;
