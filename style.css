@@ -152,6 +152,11 @@ section {
     cursor: pointer;
 }
 
+.deals button:hover {
+    background-color: rgb(154, 196, 130);
+    font-weight: bold;
+}
+
 .carousel-controls {
     display: flex;
     justify-content: center;
