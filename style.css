@@ -239,6 +239,11 @@ section {
     background-color: rgb(177, 226, 149);
     padding: 5px;
     border-radius: 5px;
+}
+
+.faq-question :hover {
+    font-weight: bolder;
+    color:#204b1f;
     cursor: pointer;
 }
 
@@ -257,10 +262,26 @@ section {
     font-size: 18px; 
     color: #2e6b2c; 
     font-family: 'Courier New', Courier, monospace;
+    display: list-item;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 4px;
+}
+
+.faq-question:hover {
+    background-color: #a4d48a;
+    font-weight: bolder;
+    color: #204b1f;
+    cursor: pointer;
 }
 
 .faq-answer { 
     color: #538851; 
+    cursor: default;
+}
+
+.faq-answer :hover {
+    font-weight: bold;
 }
 
 .faq-answer a {
