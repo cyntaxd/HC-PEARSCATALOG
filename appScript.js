@@ -25,3 +25,11 @@ const popupData = {
     `
 }
 
+const buttons = document.querySelectorAll('.product');
+const popup = document.getElementById('popup');
+const popupContent = document.getElementById('popup-content');
+const closeButton = document.getElementById('close-popup');
+
+function popup() {
+
+}
