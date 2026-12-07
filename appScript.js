@@ -25,11 +25,34 @@ const popupData = {
     `
 }
 
-const buttons = document.querySelectorAll('.product');
+const buttons = document.getElementById('.product');
 const popup = document.getElementById('popup');
 const popupContent = document.getElementById('popup-content');
 const closeButton = document.getElementById('close-popup');
 
-function popup() {
+buttons.forEach(button => {
+    button.addEventListener('click', () => {
+        const id = button.getAttribute('data-id');
+        popupContent.innerHTML = popupData[id];
+        popup.classList.remove('hidden');
 
-}
+        setTimeout(() => {
+            popup.classList.add('show-content');
+        }, 10);
+    });
+});
+
+closeButton.addEventListener('click', () => {
+    popup.classList.remove('show-content');
+    popup.classList.add('hidden');
+})
+
+document.addEventListener('click', (event) => {
+    const isClickInsidePopup = popup.contains(event.target);
+    const isPopupButton = event.target.closest('.popupButton');
+
+    if (!isClickInsidePopup && !isPopupButton && !popup.classList.contains('hidden')) {
+        popup.classList.remove('show-content');
+        popup.classList.add('hidden');
+    }
+});

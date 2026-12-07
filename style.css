@@ -293,6 +293,48 @@ section {
     font-weight: bold;
 }
 
+/* Popup styling and animations */
+
+#popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background:rgb(131, 167, 111);
+    border: 2px solid white;
+    padding: 20px;
+    z-index: 1000;
+    box-shadow: 0 0 10px rgb(90, 116, 76);
+    border-radius: 10px;
+    opacity: 1;
+    transition: opacity 0.4s ease;
+}
+
+#popup.hidden{
+    opacity: 0;
+    pointer-events: none;
+}
+
+#popup-content {
+    opacity: 0;
+    transform: scale(0.97);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+#popup.show-content #popup-content {
+    opacity: 1;
+    transform: scale(1);
+}
+
+#popup.fade-out {
+    opacity: 0;
+}
+
+#popup.fade-out #popup-content {
+    opacity: 0;
+    transform: scale(0.95);
+}
+
 /* Footer */
 .footer {
     background-color: rgb(177, 226, 149);
