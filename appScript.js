@@ -29,8 +29,8 @@ const popupData = {
             <h2>Washashing Machinines</h2>
             <p class="currentPrice">$540</p>
             <p class="description">Exclusive quality washashing machinines of exceptional durability and operation! Very conventient to use, and saves up to 5 mL of water a day!* Power efficient and fuel efficient and coolant efficient and pear efficient as well! Earns a Pear++ rating on the Pears efficiency chart. 10 minute limited warranty. </p>
-            <p class="disclaimer"></p>
-            <h3></h3>
+            <p class="disclaimer">Returns and or warranty claims not available past warranty expiry date. Warranty can be extended for a rate of $5 per day.</p>
+            <h3>Manufactured in the USA by Pears Appliances, Co. Ltd. LLC. INC.</h3>
         </div>
     `
 }
