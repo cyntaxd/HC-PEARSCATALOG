@@ -318,6 +318,25 @@ section {
     }
 }
 
+.product {
+    margin: 20px;
+    padding: 10px;
+}
+
+.product:hover {
+    background-color: #8fa175;
+    border: solid 3px #687a4e;
+    border-radius: 5px;
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.oldPrice {
+    text-decoration: line-through;
+    color: darkred;
+    font-size: 75%;
+}
+
 /* Popup styling and animations */
 
 #popup {
@@ -358,6 +377,20 @@ section {
 #popup.fade-out #popup-content {
     opacity: 0;
     transform: scale(0.95);
+}
+
+.itemPopup button {
+    width: 350px;
+    height: 35px;
+}
+
+.itemPopup button:hover {
+    cursor: pointer;
+    transform: scale(1.03);
+}
+
+.disclaimer {
+    font-size: 8px;
 }
 
 /* Footer */
