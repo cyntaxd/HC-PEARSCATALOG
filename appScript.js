@@ -48,7 +48,7 @@ buttons.forEach(button => {
 
     setTimeout(() => {
       popup.classList.add('show-content');
-    }, 10);
+    }, 6);
   });
 });
 

@@ -321,10 +321,12 @@ section {
 .product {
     margin: 20px;
     padding: 10px;
+    transform: scale(1);
+    transition: transform 400ms cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .product:hover {
-    background-color: #8fa175;
+    background-color: rgb(177, 226, 149);
     border: solid 3px #687a4e;
     border-radius: 5px;
     cursor: pointer;
@@ -337,6 +339,10 @@ section {
     font-size: 75%;
 }
 
+.readmore {
+    font-weight: bold;
+}
+
 /* Popup styling and animations */
 
 #popup {
@@ -344,7 +350,7 @@ section {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    background:rgb(131, 167, 111);
+    background:rgb(156, 199, 131);
     border: 2px solid white;
     padding: 20px;
     z-index: 1000;
@@ -365,6 +371,15 @@ section {
     transition: opacity 0.4s ease, transform 0.4s ease;
 }
 
+.itemPopup {
+    text-align: left;
+}
+
+.itemPopup img {
+    display: block;
+    margin: 0 auto;
+}
+
 #popup.show-content #popup-content {
     opacity: 1;
     transform: scale(1);
@@ -379,12 +394,12 @@ section {
     transform: scale(0.95);
 }
 
-.itemPopup button {
+#popup button {
     width: 350px;
     height: 35px;
 }
 
-.itemPopup button:hover {
+#popup button:hover {
     cursor: pointer;
     transform: scale(1.03);
 }
