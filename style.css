@@ -323,24 +323,72 @@ section {
     padding: 10px;
     transform: scale(1);
     transition: transform 400ms cubic-bezier(0.22, 1, 0.36, 1);
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .product:hover {
     background-color: rgb(177, 226, 149);
-    border: solid 3px #687a4e;
+    border: solid 2px #687a4e;
     border-radius: 5px;
     cursor: pointer;
-    transform: scale(1.05);
+    transform: scale(1.02);
+}
+
+.price-group {
+    display: flex;
 }
 
 .oldPrice {
     text-decoration: line-through;
     color: darkred;
     font-size: 75%;
+    padding: 7px 0 0 10px;
 }
 
 .readmore {
     font-weight: bold;
+}
+
+.closeButton {
+    width: 350px;
+    height: 35px;
+    color: white;
+    border-radius: 10px;
+    border: white solid 3px;
+    background-color: rgb(156, 199, 131);
+}
+
+.closeButton:hover {
+    cursor: pointer;
+    font-weight: bold;
+    border: white solid 4px;
+    background-color: rgb(135, 172, 113);
+}
+
+.mini-close {
+    position: absolute;
+    margin: 3px;
+    padding: 0 3px 0 3px;
+    border-radius: 5px;
+    border: white 2px solid;
+    top: 8px;
+    right: 8px;
+    z-index: 2;
+    font-weight: bold;
+    font-family: Bungee, cursive;
+    color: white;
+    font-weight: lighter;
+    font-size: 20px;
+}
+
+.mini-close:hover {
+    cursor: pointer;
+    font-weight: bolder;
+    color: darkred;
+    transform: scale(1.03);
+    padding: 0 3px 0 3px;
+    border-radius: 5px;
+    border: darkred 2px solid;
 }
 
 /* Popup styling and animations */
@@ -371,11 +419,12 @@ section {
     transition: opacity 0.4s ease, transform 0.4s ease;
 }
 
-.itemPopup {
+#popup-content {
     text-align: left;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-.itemPopup img {
+#popup-content img {
     display: block;
     margin: 0 auto;
 }
@@ -392,16 +441,6 @@ section {
 #popup.fade-out #popup-content {
     opacity: 0;
     transform: scale(0.95);
-}
-
-#popup button {
-    width: 350px;
-    height: 35px;
-}
-
-#popup button:hover {
-    cursor: pointer;
-    transform: scale(1.03);
 }
 
 .disclaimer {
