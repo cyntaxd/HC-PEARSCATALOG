@@ -293,6 +293,31 @@ section {
     font-weight: bold;
 }
 
+/* [APPLIANCES] items */
+
+.app-products {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.app-products img {
+    width: 400px;
+    height: 400px;
+}
+
+@media (max-width: 900px) {
+    .app-products {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .app-products {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Popup styling and animations */
 
 #popup {
