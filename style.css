@@ -319,7 +319,7 @@ section {
 }
 
 .product {
-    margin: 20px;
+    margin: 5px;
     padding: 10px;
     border: 2px solid transparent;
     border-radius: 5px;
@@ -347,6 +347,10 @@ section {
 
 .readmore {
     font-weight: bold;
+}
+
+.readmore:hover {
+    text-decoration: underline;
 }
 
 .closeButton {
