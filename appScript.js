@@ -53,7 +53,7 @@ const popupData = {
     </div>
     <p class="description">The World's FIRST Dishdirtyer! It can dirty up to 300 dishes an hour! Efficiency rating at 300 grams of dirt usage per hour. No other dishdirtyer is this economical*! 23" clearance required to install in undercounter dishwasher space. Other forms/alternatives of dirt are also accepted, such as clay, silt and sewage.</p>
     <p class="disclaimer">*No other dishdirtyer exists so this statement is true. Additionally, do not use dishdirtyer with soap or water or warranty is null and void.</p>
-    <h3></h3>
+    <h3>Proudly sponsored by Big Dirt</h3>
   `
 }
 
