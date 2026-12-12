@@ -43,6 +43,17 @@ const popupData = {
     <p class="description">Our new in-house (or rather, in-catalog) brand refrigerator, the PearMax Chill 300! Now with 2 more modes! Oven and Antarctica modes now unlockable with extra payment of $500 each. New upgrade over previous generation (Chill 200): anti-theft countermeasures utilizing RDX explosive, Quick Kill APS, and ARAT I ERA.</p>
     <p class="disclaimer">Modes do not have a separate chamber. All 3 modes (including standard) utilize the main refrigerator chamber.</p>
     <h3>Proudly made in Zimbabwe by the PowerSlow Electrical Corporation</h3>
+  `,
+  dish: `
+    <img src="content/dishwasher.png">
+    <h2>PearMax Wash⁻¹ 360 Dishdirtyer</h2>
+    <div class="price-group">
+      <p class="currentPrice">$1099</p>
+      <p class="oldPrice">$1399</p>
+    </div>
+    <p class="description">The World's FIRST Dishdirtyer! It can dirty up to 300 dishes an hour! Efficiency rating at 300 grams of dirt usage per hour. No other dishdirtyer is this economical*! 23" clearance required to install in undercounter dishwasher space. Other forms/alternatives of dirt are also accepted, such as clay, silt and sewage.</p>
+    <p class="disclaimer">No other dishdirtyer exists so this statement is true. Additionally, do not use dishdirtyer with soap or water or warranty is null and void.</p>
+    <h3></h3>
   `
 }
 
