@@ -1,38 +1,49 @@
 /* 
-          <img src=""> // image src
-          <h2></h2>  // product title/name
-          <div class="price-group">
-            <p class="currentPrice">$</p> // current price
-            <p class="oldPrice">$</p> // old price(if applicable)
-          </div>
-          <p class="description"></p> // description
-          <p class="disclaimer"></p> // disclaimer (if applicable)
-          <h3></h3>
+    <img src=""> // image src
+    <h2></h2>  // product title/name
+    <div class="price-group">
+      <p class="currentPrice">$</p> // current price
+      <p class="oldPrice">$</p> // old price(if applicable)
+    </div>
+    <p class="description"></p> // description
+    <p class="disclaimer"></p> // disclaimer (if applicable)
+    <h3></h3>
 
 */
 
 const popupData = {
-    toaster: `
-          <img src="content/sentient toaster.png">
-          <h2>Sentient Toaster</h2>
-          <div class="price-group">
-            <p class="currentPrice">$120</p>
-            <p class="oldPrice">$240</p>
-          </div>
-          <p>Our premier product, a high quality, high intelligence sentient toaster. Is capable of sustaining conversation with all topics, and retains memory of previous conversations! Is capable of conversing with multiple individuals at the same time, so your breakfasts, lunches or dinners will be so much more interactive and so less lonelier!</p>
-          <p class="disclaimer">Toaster memory is subject to random remote searches for user safety</p>
-          <h3>Proudly sponsored by Block Safety</h3>
-    `,
-    washing: `
-          <img src="content/washing machine.png">
-          <h2>Washashing Machinines</h2>
-          <div class="price-group">
-            <p class="currentPrice">$540</p>
-          </div>
-          <p class="description">Exclusive quality washashing machinines of exceptional durability and operation! Very conventient to use, and saves up to 5 mL of water a day! Power efficient and fuel efficient and coolant efficient and pear efficient as well! Earns a Pear++ rating on the Pears efficiency chart. 10 minute limited warranty. </p>
-          <p class="disclaimer">Returns and or warranty claims not available past warranty expiry date. Warranty can be extended for a rate of $5 per day.</p>
-          <h3>Manufactured in the USA by Pears Appliances, Co. Ltd. LLC. INC.</h3>
-    `
+  toaster: `
+    <img src="content/sentient toaster.png">
+    <h2>PearMaxPro Sentient Toaster</h2>
+    <div class="price-group">
+      <p class="currentPrice">$120</p>
+      <p class="oldPrice">$240</p>
+    </div>
+    <p>Our premier product, a high quality, high intelligence sentient toaster. Is capable of sustaining conversation with all topics, and retains memory of previous conversations! Is capable of conversing with multiple individuals at the same time, so your breakfasts, lunches or dinners will be so much more interactive and so less lonelier!</p>
+    <p class="disclaimer">Toaster memory is subject to random remote searches for user safety</p>
+    <h3>Proudly sponsored by Block Safety</h3>
+  `,
+  washing: `
+    <img src="content/washing machine.png">
+    <h2>PearMax Wett™ Washashing Machinine</h2>
+    <div class="price-group">
+      <p class="currentPrice">$540</p>
+    </div>
+    <p class="description">Exclusive quality washashing machinines of exceptional durability and operation! Very conventient to use, and saves up to 5 mL of water a day! Power efficient and fuel efficient and coolant efficient and pear efficient as well! Earns a Pear++ rating on the Pears efficiency chart. 10 minute limited warranty. </p>
+    <p class="disclaimer">Returns and or warranty claims not available past warranty expiry date. Warranty can be extended for a rate of $5 per day.</p>
+    <h3>Manufactured in the USA by Pears Appliances, Co. Ltd. LLC. INC.</h3>
+  `,
+  refrig: `
+    <img src="content/refrigerator.png">
+    <h2>PearMax Chill™ 300 Refrigerator</h2>
+    <div class="price-group">
+      <p class="currentPrice">$1799</p>
+      <p class="oldPrice">$2399</p>
+    </div>
+    <p class="description">Our new in-house (or rather, in-catalog) brand refrigerator, the PearMax Chill 300! Now with 2 more modes! Oven and Antarctica modes now unlockable with extra payment of $500 each. New upgrade over previous generation (Chill 200): anti-theft countermeasures utilizing RDX explosive, Quick Kill APS, and ARAT I ERA.</p>
+    <p class="disclaimer">Modes do not have a separate chamber. All 3 modes (including standard) utilize the main refrigerator chamber.</p>
+    <h3>Proudly made in Zimbabwe by the PowerSlow Electrical Corporation</h3>
+  `
 }
 
 const buttons = document.querySelectorAll('.popup-button');
