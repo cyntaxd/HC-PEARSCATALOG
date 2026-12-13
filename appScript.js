@@ -57,7 +57,13 @@ const popupData = {
   `,
   fProcessor: `
     <img src="content/food processor.png">
-    <h2>PearMax Chopp&trade; 600 Food Processor
+    <h2>PearMax Chopp&trade; 600 Food Processor</h2>
+    <div class="price-group">
+      <p class="currentPrice">$999</p>
+    </div>
+    <p class="description">Ever have trouble with your food processor being unable to chop your vegetables? Well look no further than the PearMax Chopp&trade; 600, the industry leading food processor. Equipped with extremely tough steel alloy blades, this machine is guaranteed to cut up anything you put inside. Powered by a 5.5kW / 7.5 hp electric motor, it can process up to 250kg of vegetables and whatnot in a single hour!</p>
+    <p class="disclaimer">PearMax and its parent company Pears Catalog is not responsible for loss of limbs, life or other injuries gained from improperly using this machine.</p>
+    <h3>Made with American Manufactured Steel (with steel sourced from domestic and foreign sources)</h3>
   `
 }
 
