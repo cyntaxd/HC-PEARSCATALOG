@@ -56,7 +56,7 @@ const popupData = {
     <h3>Proudly sponsored by Big Dirt</h3>
   `,
   fProcessor: `
-    <img src="content/food processor.jpg">
+    <img src="content/food processor.png">
     <h2>PearMax Chopp&trade; 600 Food Processor
   `
 }
