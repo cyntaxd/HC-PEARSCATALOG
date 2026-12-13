@@ -55,7 +55,7 @@ const popupData = {
     <p class="disclaimer">*No other dishdirtyer exists so this statement is true. Additionally, do not use dishdirtyer with soap or water or warranty is null and void.</p>
     <h3>Proudly sponsored by Big Dirt</h3>
   `,
-  fProcessor: `
+  processor: `
     <img src="content/food processor.png">
     <h2>PearMax Chopp&trade; 600 Food Processor</h2>
     <div class="price-group">
