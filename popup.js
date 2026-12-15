@@ -22,7 +22,7 @@ const closeBtns = document.querySelectorAll('.close-popup');
 buttons.forEach(button => {
   button.addEventListener('click', () => {
     const id = button.getAttribute('data-id');
-    popupContent.innerHTML = popupData[id];
+    popupContent.innerHTML = popupData[id] || '';
     popup.classList.remove('hidden');
 
     setTimeout(() => {

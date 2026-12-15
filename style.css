@@ -183,9 +183,7 @@ section {
     z-index: 0;
 }
 
-.deal-slide.active,
-.deal-slide.previous,
-.deal-slide.next {
+.deal-slide.active, .deal-slide.previous, .deal-slide.next {
     opacity: 1;
 }
 
