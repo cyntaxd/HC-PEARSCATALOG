@@ -1,4 +1,5 @@
-/* 
+/* TEMPLATE FOR [PAGE]DATA FILES
+
     <img src=""> // image src
     <h2></h2>  // product title/name
     <div class="price-group">
@@ -12,7 +13,6 @@
 */
 
 const popupData = window.popupData || {};
-
 
 const buttons = document.querySelectorAll('.popup-button');
 const popup = document.getElementById('popup');
