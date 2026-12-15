@@ -64,6 +64,17 @@ const popupData = {
     <p class="description">Ever have trouble with your food processor being unable to chop your vegetables? Well look no further than the PearMax Chopp&trade; 600, the industry leading food processor. Equipped with extremely tough steel alloy blades, this machine is guaranteed to cut up anything you put inside. Powered by a 5.5kW / 7.5 hp electric motor, it can process up to 250kg of vegetables and whatnot in a single hour!</p>
     <p class="disclaimer">PearMax and its parent company Pears Catalog is not responsible for loss of limbs, life or other injuries gained from improperly using this machine.</p>
     <h3>Made with American Manufactured Steel (with steel sourced from domestic and foreign sources)</h3>
+  `,
+  incinerator: `
+    <img src="content/incinerator.png">
+    <h2><span class="used">[REFURBISHED]</span> Generic At-Home Incinerator</h2>
+    <div class="price-group">
+      <p class="currentPrice">$5999</p>
+      <p class="oldPrice">$6999</p>
+    </div>
+    <p class="description">Lightly used incinerators, of similar make and model to one displayed. Very convient and easy to start up and operate within a home with connections to a gas line. Burns cleanly up to 1200&deg;C, which is hot enough to melt the surface of the sun*. Rated for medical use but is highly not recommended. Other features include: autoclave but with fire, meat smoker, and improptu toaster.</p>
+    <p class="disclaimer">*Claim is not verified by any legal entity. Also Pears Catalog is not responsible for a 2000% spike in gas utility bill nor a 500% spike in charge for said utility across the entire neighborhood.</p>
+    <h3>Refurbished by PearMax, sold by Pears Catalog. Processed in Guatemala</h3>
   `
 }
 
