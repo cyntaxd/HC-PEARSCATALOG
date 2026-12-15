@@ -340,6 +340,10 @@ section {
     font-weight: bolder;
 }
 
+.used, .special {
+    color: rgb(34, 34, 190);
+}
+
 .price-group {
     display: flex;
 }
