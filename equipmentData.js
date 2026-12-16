@@ -31,7 +31,7 @@ window.popupData = {
         <p class="disclaimer">Shipping damage not covered by warranty.</p>
         <h3>Sold in collaboration with Timu, 'Shop Like a Trillionaire'</h3>
     `,
-    blank: `
+    shovel: `
         <img src="content/spoon.png">
         <h2>Tempered Steel Shovel</h2>
         <div class="price-group">
