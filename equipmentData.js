@@ -42,15 +42,15 @@ window.popupData = {
         <p class="disclaimer">Contains lead for flavor, may be harmful to human health. Known to the State of California to cause cancer or birth defects (Prop 65). Just the State of California though, effects are unkown out-of-state.</p>
         <h3>Manufactured and sold by Pear UTNSL&trade; Corporation</h3>
     `,
-    blank: `
-        <img src="">
+    crucible: `
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQjuVShr63HrY_37pjmEPrNcltydP5GJXll0Q2xxVzTSQ&s">
         <h2></h2>
         <div class="price-group">
-            <p class="currentPrice">$</p>
-            <p class="oldPrice">$</p>
+            <p class="currentPrice">$10.99</p>
+            <p class="oldPrice">$14.99</p>
         </div>
-        <p class="description"></p>
-        <p class="disclaimer"></p>
-        <h3></h3>
+        <p class="description">Boss told me to add a crucible to the site so I found the cheapest one I could, I hope he's happy! It can probably handle up to 2000&deg;C, as that's the average range of a cheap crucible I think. I'm not too sure, but you could probably melt iron and gold in this with no problem at all. Not exactly too sure how to melt metals and stuff in this specific crucible model as it looks a little bit different than the others. But I'm sure it'll work properly. Promotion, here I come!</p>
+        <p class="disclaimer">Product may not match listing image or description. Product offer put up by an intern from Pears Catalog. Call us at 911-911-9111 for corrections.</p>
+        <h3>Approved by the FDA (Freddy's Dumpster of an Association)</h3>
     `
 }
