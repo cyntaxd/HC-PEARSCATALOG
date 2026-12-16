@@ -52,5 +52,15 @@ window.popupData = {
         <p>The CyberStrenth Mini Pro Minus PC is built for gaming, E-sports and competitive Excel. At such a low price tag, it still manages to boast a PearMax-AMP Ridge 7 2790 XTREME, 32GB of DDR4 running at a blistering 3600MT/s, a MVIDI XTR Pro 460 6GB, as well as a staggering 768GB of storage. Easily reaches 300 FPS* in GTA 6 with Ultra settings enabled, and 500+ FPS in all other games. Great budget option for workstation tasks as well! All within a small, compact form factor!</p>
         <p class="disclaimer">*framerate assisted with MVIDI DLXX&trade; 17.0 FRAMEBOOST&trade; along with MVIDI UPSCLR&trade; 5.5 AA&trade; (astronomically ass) AI assisted resolution upscaler</p>
         <h2>Made by CyberStrength USA</h2>
+    `,
+    usedcpu: `
+        <img src="content/usedcpu.png">
+        <h2><span class="used">[OPEN BOX]</span> AMD Ryzen 7 7800X3D</h2>
+        <div class="price-group">
+            <p class="currentPrice">$379.99</p>
+        </div>
+        <p>The Ryzen 7 7800X3D was the previous industry leading CPU before the Ridge 7 2790 XTREME took the throne, but it is still an extremely capable processor. It can handle a wide variety of tasks, ranging from gaming to 3d modeling to video editing to streaming. It's not hard to go wrong with this CPU, and it matches great with the high-end graphics cards. The 7800X3D delivers 10% less performance than the 2790 XTREME. This specific model is a open-box model. Confirmed extremely light use or no usage.</p>
+        <p class="disclaimer">CPU on arrival may be an Intel Celeron D 346. No RMAs for any reason, including DOA units.</p>
+        <h2>Approved by Pears Catalog technicians</h2>
     `
 }
