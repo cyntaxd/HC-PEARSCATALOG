@@ -31,5 +31,15 @@ window.popupData = {
         <p>The PearMax Pearphone 2 PRO MAX ULTRA ULTIMATE SUPER TI XTX is a flagship IntelligencePhone&trade;. Compared to the likes of iPhone and Samsung Galaxy, the Pearphone outperforms them. Equipped with a staggering combined 500MP camera, a lightning and headphone jack, 3 HDMI ports and a D-pad, this phone is built for winners. The Pearphone base model comes with the P3 Pear Silicon chip, with 8GB of memory and 256GB of storage.</p>
         <p class="disclaimer">Phone body made of bonded asbestos and Agent Orange for pest repellent purposes. Known to the State of California to cause instantaneous atomic vaporization of user upon contact with acetone (for some reason currently unkown).
         <h2>Manufactured in Glorious Albania</h2>
+    `,
+    cpu: `
+        <img src="content/cpu.png">
+        <h2>PearMax-AMP Ridge 5 2600 XTREME</h2>
+        <div class="price-group">
+            <p class="currentPrice">$299.99</p>
+        </div>
+        <p>PearMax, in collaboration with AMP, have developed the newest premier all-use processor. With 7.5 cores and 15 threads, this beast can do anything that you can possibly throw at it, short of datacenter tasks. Equipped with a staggering 45MB of L3 cache and with support up to 4GB of DDR4 2133 ECC memory, this tank will pull ahead in tasks previously thought impossible. It can even double as a space heater, with a TDP of 175W.</p>
+        <p class="disclaimer">Single use only as it self-destructs once it is taken out of a socket it was in</h2>
+        <h2>Silicon chip made by GSMC (Guatemala Semiconductor Manufacturing Company)</h2>
     `
 }
