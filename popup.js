@@ -1,13 +1,13 @@
 /* TEMPLATE FOR [PAGE]DATA FILES
 
-    <img src=""> // image src
-    <h2></h2>  // product title/name
+    <img src="">
+    <h2></h2>
     <div class="price-group">
-      <p class="currentPrice">$</p> // current price
-      <p class="oldPrice">$</p> // old price(if applicable)
+      <p class="currentPrice">$</p>
+      <p class="oldPrice">$</p>
     </div>
-    <p class="description"></p> // description
-    <p class="disclaimer"></p> // disclaimer (if applicable)
+    <p class="description"></p>
+    <p class="disclaimer"></p>
     <h3></h3>
 
 */
