@@ -30,7 +30,7 @@ window.popupData = {
         <p class="description">Yes, you saw the price. This is indeed a genuine, CAT bulldozer for only the low, low price of $48.99! First come first serve, as there are only a few of these available for sale. These are capable machines, able to push and haul loads of rocks, rubble and dirt anywhere. Covered by our Trust Me Bro&trade; warranty for two months (wow, so exclusive!). Some units may have minor cosmetic damages from transport. Units may show up as stolen when searched on the CATalog (get it? CAT catalog???? ok nvm), but this is a normal, expected occurance.</p>
         <p class="disclaimer">Shipping damage not covered by warranty.</p>
         <h3>Sold in collaboration with Timu, 'Shop Like a Trillionaire'</h3>
-    `,
+    `/*,
     blank: `
         <img src="">
         <h2></h2>
@@ -52,5 +52,5 @@ window.popupData = {
         <p class="description"></p>
         <p class="disclaimer"></p>
         <h3></h3>
-    `
+    `*/
 }
