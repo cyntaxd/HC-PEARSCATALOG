@@ -481,6 +481,7 @@ section {
     box-sizing: border-box;
     margin: auto 0 0;
     font-family: 'Courier New', Courier, monospace;
+    margin-top: 40px;
 }
 
 .links {
