@@ -20,7 +20,7 @@ window.popupData = {
         <p>The RMS Titanic in all it's glory. The unsinkable ship. Genuine, only ONE LEFT! Not a replica. Restored after 3 years of sitting in a warehouse, so expect minor cosmetic issues. Other than that, this ol' ship is ready to sail! Start her engines right up and take her on a second maiden voyage across the Atlantic! Comes with a dozen tons of coal to start off, but you will need to buy more of your own. Made of iron and steel and whatnot idk im not a materials engineer--- AHEM. I mean made of quality metals.</p>
         <p class="disclaimer">Information on the first maiden voyage is restricted by the Federal Bereau of Investigation and the Federal Government of the United States of America.</p>
         <h3>ONLY ONE LEFT!!!! BUY NOW!!!</h3>
-    `,
+    ` /*,
     battleship: `
         <img src="">
         <h2></h2>
@@ -42,5 +42,5 @@ window.popupData = {
         <p></p>
         <p class="disclaimer"></p>
         <h3></h3>
-    `,
+    ` */
 }
