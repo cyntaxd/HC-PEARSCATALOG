@@ -293,14 +293,14 @@ section {
 
 /* Products */
 
-.app-products {
+.products {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     margin: 15px;
     gap: 15px;
 }
 
-.app-products img {
+.products img {
     display: block;
     width: 100%;
     max-width: 400px;
@@ -311,13 +311,13 @@ section {
 }
 
 @media (max-width: 900px) {
-    .app-products {
+    .products {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
 
 @media (max-width: 600px) {
-    .app-products {
+    .products {
         grid-template-columns: 1fr;
     }
 }
