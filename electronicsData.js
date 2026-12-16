@@ -59,7 +59,7 @@ window.popupData = {
         <div class="price-group">
             <p class="currentPrice">$379.99</p>
         </div>
-        <p>The Ryzen 7 7800X3D was the previous industry leading CPU before the Ridge 7 2790 XTREME took the throne, but it is still an extremely capable processor. It can handle a wide variety of tasks, ranging from gaming to 3d modeling to video editing to streaming. It's not hard to go wrong with this CPU, and it matches great with the high-end graphics cards. The 7800X3D delivers 10% less performance than the 2790 XTREME. This specific model is a open-box model. Confirmed extremely light use or no usage.</p>
+        <p>The Ryzen 7 7800X3D was the previous industry leading CPU before the Ridge 7 2790 XTREME took the throne, but it is still an extremely capable processor. It can handle a wide variety of tasks, ranging from gaming to 3D modeling to video editing to streaming. It's not hard to go wrong with this CPU, and it matches great with the high-end graphics cards. The 7800X3D delivers 10% less performance than the 2790 XTREME. This specific model is a open-box model. Confirmed extremely light use or no usage.</p>
         <p class="disclaimer">CPU on arrival may be an Intel Celeron D 346. No RMAs for any reason, including DOA units.</p>
         <h2>Approved by Pears Catalog technicians</h2>
     `
