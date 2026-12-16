@@ -30,17 +30,17 @@ window.popupData = {
         <p class="description">Yes, you saw the price. This is indeed a genuine, CAT bulldozer for only the low, low price of $48.99! First come first serve, as there are only a few of these available for sale. These are capable machines, able to push and haul loads of rocks, rubble and dirt anywhere. Covered by our Trust Me Bro&trade; warranty for two months (wow, so exclusive!). Some units may have minor cosmetic damages from transport. Units may show up as stolen when searched on the CATalog (get it? CAT catalog???? ok nvm), but this is a normal, expected occurance.</p>
         <p class="disclaimer">Shipping damage not covered by warranty.</p>
         <h3>Sold in collaboration with Timu, 'Shop Like a Trillionaire'</h3>
-    `/*,
+    `,
     blank: `
-        <img src="">
-        <h2></h2>
+        <img src="content/spoon.png">
+        <h2>Tempered Steel Shovel</h2>
         <div class="price-group">
-            <p class="currentPrice">$</p>
-            <p class="oldPrice">$</p>
+            <p class="currentPrice">$15.99</p>
+            <p class="oldPrice">$19.99</p>
         </div>
-        <p class="description"></p>
-        <p class="disclaimer"></p>
-        <h3></h3>
+        <p class="description">This high quality shovel is made of American tempered steel. It is the best shovel money can buy, as our tests have proven that it is stronger and more durable than competitions' shovels of similar prices. Our shovel also incorporates our proprietary VibraTech&trade; technology, allowing for better and easier digging. THe unique full-metal shape and construction of our shovel also allows it to be used as a spoon. As seen on TV and FISHTANK.</p>
+        <p class="disclaimer">Contains lead for flavor, may be harmful to human health. Known to the State of California to cause cancer or birth defects (Prop 65). Just the State of California though, effects are unkown out-of-state.</p>
+        <h3>Manufactured and sold by Pear UTNSL&trade; Corporation</h3>
     `,
     blank: `
         <img src="">
@@ -52,5 +52,5 @@ window.popupData = {
         <p class="description"></p>
         <p class="disclaimer"></p>
         <h3></h3>
-    `*/
+    `
 }
