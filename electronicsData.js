@@ -41,5 +41,16 @@ window.popupData = {
         <p>PearMax, in collaboration with AMP, have developed the newest premier all-use processor. With 7.5 cores and 15 threads, this beast can do anything that you can possibly throw at it, short of datacenter tasks. Equipped with a staggering 45MB of L3 cache and with support up to 4GB of DDR4 2133 ECC memory, this tank will pull ahead in tasks previously thought impossible. It can even double as a space heater, with a TDP of 175W.</p>
         <p class="disclaimer">Single use only as it self-destructs once it is taken out of a socket it was in</h2>
         <h2>Silicon chip made by GSMC (Guatemala Semiconductor Manufacturing Company)</h2>
+    `,
+    pc: `
+        <img src="content/pc.png">
+        <h2>CyberStrength Mini Pro Minus</h2>
+        <div class="price-group">
+            <p class="currentPrice">$999.99</p>
+            <p class="oldPrice">$1299.99</p>
+        </div>
+        <p>The CyberStrenth Mini Pro Minus PC is built for gaming, E-sports and competitive Excel. At such a low price tag, it still manages to boast a PearMax-AMP Ridge 7 2790 XTREME, 32GB of DDR4 running at a blistering 3600MT/s, a MVIDI XTR Pro 460 6GB, as well as a staggering 768GB of storage. Easily reaches 300 FPS* in GTA 6 with Ultra settings enabled, and 500+ FPS in all other games. Great budget option for workstation tasks as well! All within a small, compact form factor!</p>
+        <p class="disclaimer">*framerate assisted with MVIDI DLXX&trade; 17.0 FRAMEBOOST&trade; along with MVIDI UPSCLR&trade; 5.5 AA&trade; (astronomically ass) AI assisted resolution upscaler</p>
+        <h2>Made by CyberStrength USA</h2>
     `
 }
