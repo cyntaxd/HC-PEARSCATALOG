@@ -410,6 +410,20 @@ section {
     .products {
         grid-template-columns: 1fr;
     }
+
+    .main {
+        width: calc(100% - 32px);
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .info-card,
+    .contact-card,
+    .notice-card {
+        padding: 18px;
+    }
 }
 
 .product {
@@ -563,6 +577,77 @@ section {
     width: 70%;
     align-self: center;
     text-align: left;
+}
+
+.info-page {
+    display: grid;
+    gap: 16px;
+}
+
+.info-card,
+.contact-card,
+.notice-card {
+    box-sizing: border-box;
+    background-color: rgb(177, 226, 149);
+    border: 2px solid rgb(133, 170, 112);
+    border-radius: 10px;
+    padding: 22px 24px;
+}
+
+.info-card h2,
+.contact-card h2,
+.notice-card h2 {
+    margin-top: 0;
+    font-family: "Staatliches", sans-serif;
+    letter-spacing: 0.5px;
+}
+
+.info-card p,
+.contact-card p,
+.notice-card p {
+    line-height: 1.6;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.contact-label {
+    display: inline-block;
+    margin-bottom: 8px;
+    color: rgb(91, 116, 77);
+    font-family: "Courier New", monospace;
+    font-size: 0.85rem;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.contact-card address {
+    margin: 18px 0;
+    font-size: 1.15rem;
+    font-style: normal;
+    font-weight: bold;
+}
+
+.contact-button {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 10px 14px;
+    border-radius: 6px;
+    background-color: rgb(48, 102, 50);
+    color: white;
+    font-weight: bold;
+}
+
+.contact-button:hover {
+    background-color: rgb(35, 78, 38);
+}
+
+.small-note {
+    font-size: 0.9rem;
 }
 
 /* Footer */
