@@ -31,16 +31,16 @@ window.popupData = {
         <p class="disclaimer">No returns will be issued over the size of the straw.</p>
         <h3>Sponsored by <em>Big Straw</em></h3>
     `,
-    blank: `
-        <img src="">
-        <h2></h2>
+    gun: `
+        <img src="content/gun.png">
+        <h2>PearMax ARSFT&trade; Taurus Raging Judge Airsoft Replica</h2>
         <div class="price-group">
-            <p class="currentPrice">$</p>
-            <p class="oldPrice">$</p>
+            <p class="currentPrice">$599.99</p>
+            <p class="oldPrice">$699.99</p>
         </div>
-        <p class="description"></p>
-        <p class="disclaimer"></p>
-        <h3></h3>
+        <p class="description">PearMax is proud to present our first ever airsoft gun; the ARSFT&trade; Taurus Raging Judge Airsoft Replica gun. It fires 11.43mm BBs, .410 bore shot shells, and/or .45 Colt all from the same six or five shot cylinder. WARNING: THIS IS A REPLICA AIRSOFT WEAPON, NOT AN ACTUAL FIREARM WINK WINK WINK. (actual disclaimer: none of this shit is for sale, it's a joke website). Anyways, we've tested it out on Bob the Intern and he's still in shock from how good it is! Or so we think that's the reaon why he's splayed on the floor...</p>
+        <p class="disclaimer">PearMax ARSFT&trade; is not responsible for any injuries or felonies gained from usage of this product. Do not use it for illicit activities.</p>
+        <h3>Please don't copyright strike me Taurus</h3>
     `,
     blank: `
         <img src="">
