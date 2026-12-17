@@ -9,16 +9,16 @@ window.popupData = {
         <p class="disclaimer">Oxygenbus and its subsidiaries are not responsible for airliner disintegration mid-flight or any catastrophic accidents.</p>
         <h3>Proudly designed and made in Moldova by OxygenBus International</h3>
     `,
-    blank: `
-        <img src="">
-        <h2></h2>
+    takis: `
+        <img src="content/takis.png">
+        <h2>Takis</h2>
         <div class="price-group">
-            <p class="currentPrice">$</p>
-            <p class="oldPrice">$</p>
+            <p class="currentPrice">$7.99</p>
+            <p class="oldPrice">$9.99</p>
         </div>
-        <p class="description"></p>
-        <p class="disclaimer"></p>
-        <h3></h3>
+        <p class="description">Spicy chips! Packed with chili and lime flavor, these chips are sure to light up your day! Best consumed on a chilly day (get it?? haha... im so getting fired for this) or with a cold beverage to counteract the spice! Size shown is a 9.9 ounce bag.</p>
+        <p class="disclaimer">Up to 90% of this bag may be air</p>
+        <h3>"i love these dipped in pork lard" - weird ass intern</h3>
     `,
     blank: `
         <img src="">
