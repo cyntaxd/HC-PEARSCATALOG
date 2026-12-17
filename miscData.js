@@ -53,16 +53,16 @@ window.popupData = {
         <p class="disclaimer">Insurance not included with purchase. Temp plates also not included.</p>
         <h3>Imported from Italy by PearMax VHCL&trade; International.</h3>
     `,
-    blank: `
-        <img src="">
-        <h2></h2>
+    roach: `
+        <img src="content/roach.png">
+        <h2>roach</h2>
         <div class="price-group">
-            <p class="currentPrice">$</p>
-            <p class="oldPrice">$</p>
+            <p class="currentPrice">$0.29</p>
+            <p class="oldPrice">$0.30</p>
         </div>
-        <p class="description"></p>
-        <p class="disclaimer"></p>
-        <h3></h3>
+        <p class="description">roach</p>
+        <p class="disclaimer">roach</p>
+        <h3>ITS A ROACH!!!</h3>
     `,
     blank: `
         <img src="">
