@@ -1,6 +1,6 @@
 window.popupData = {
     toaster: `
-    <img src="content/sentient toaster.png">
+    <img src="../content/sentient toaster.png">
     <h2>PearMaxPro Sentient Toaster</h2>
     <div class="price-group">
       <p class="currentPrice">$119.99</p>
@@ -11,7 +11,7 @@ window.popupData = {
     <h3>Proudly sponsored by Block Safety</h3>
   `,
   washing: `
-    <img src="content/washing machine.png">
+    <img src="../content/washing machine.png">
     <h2>PearMax Wett™ Washashing Machinine</h2>
     <div class="price-group">
       <p class="currentPrice">$539.99</p>
@@ -21,7 +21,7 @@ window.popupData = {
     <h3>Manufactured in the USA by Pears Appliances, Co. Ltd. LLC. INC.</h3>
   `,
   refrig: `
-    <img src="content/refrigerator.png">
+    <img src="../content/refrigerator.png">
     <h2>PearMax Chill™ 300 Refrigerator</h2>
     <div class="price-group">
       <p class="currentPrice">$1799.99</p>
@@ -32,7 +32,7 @@ window.popupData = {
     <h3>Proudly made in Zimbabwe by the PowerSlow Electrical Corporation</h3>
   `,
   dish: `
-    <img src="content/dishwasher.png">
+    <img src="../content/dishwasher.png">
     <h2>PearMax Wash⁻¹ 360 Dishdirtyer</h2>
     <div class="price-group">
       <p class="currentPrice">$1099.99</p>
@@ -43,7 +43,7 @@ window.popupData = {
     <h3>Proudly sponsored by Big Dirt</h3>
   `,
   processor: `
-    <img src="content/food processor.png">
+    <img src="../content/food processor.png">
     <h2>PearMax Chopp&trade; 600 Food Processor</h2>
     <div class="price-group">
       <p class="currentPrice">$999.99</p>
@@ -53,7 +53,7 @@ window.popupData = {
     <h3>Made with American Manufactured Steel (with steel sourced from domestic and foreign sources)</h3>
   `,
   incinerator: `
-    <img src="content/incinerator.png">
+    <img src="../content/incinerator.png">
     <h2><span class="used">[REFURBISHED]</span> Generic At-Home Incinerator</h2>
     <div class="price-group">
       <p class="currentPrice">$5999.99</p>
@@ -64,7 +64,7 @@ window.popupData = {
     <h3>Refurbished by PearMax, sold by Pears Catalog. Processed in Guatemala</h3>
   `,
     gpu: `
-        <img src="content/rtxrx9950x3d9090xttixtxsupergrefe.jpg">
+        <img src="../content/rtxrx9950x3d9090xttixtxsupergrefe.jpg">
         <h2><span class="special">[SPECIAL PROMO!]</span> RTX RX 9950X3D 9090 XT Ti XTX Super GRE FE</h2>
         <div class="price-group">
             <p class="currentPrice">$5999.98</p>
@@ -75,7 +75,7 @@ window.popupData = {
         <h2>Developed in tandem with AMP (Advanced Micro Products) in Clanta Sara, USA.</h2>
     `,
     blueberrypi: `
-        <img src="content/blueberry pi.png">
+        <img src="../content/blueberry pi.png">
         <h2>PearMax Blueberry Pi&trade; 5</h2>
         <div class="price-group">
             <p class="currentPrice">$119.99</p>
@@ -86,7 +86,7 @@ window.popupData = {
         <h2>Sponsored by SuperNotEvilTechCorp Corp. Co. Company</h2>
     `,
     pearphone: `
-        <img src="content/pear phone.png">
+        <img src="../content/pear phone.png">
         <h2>PearMax Pearphone 2 PRO MAX ULTRA ULTIMATE SUPER TI XTX</h2>
         <div class="price-group">
             <p class="currentPrice">$899.99</p>
@@ -97,7 +97,7 @@ window.popupData = {
         <h2>Manufactured in Glorious Albania</h2>
     `,
     cpu: `
-        <img src="content/cpu.png">
+        <img src="../content/cpu.png">
         <h2>PearMax-AMP Ridge 5 2600 XTREME</h2>
         <div class="price-group">
             <p class="currentPrice">$299.99</p>
@@ -107,7 +107,7 @@ window.popupData = {
         <h2>Silicon chip made by GSMC (Guatemala Semiconductor Manufacturing Company)</h2>
     `,
     pc: `
-        <img src="content/pc.png">
+        <img src="../content/pc.png">
         <h2>CyberStrength Mini Pro Minus</h2>
         <div class="price-group">
             <p class="currentPrice">$999.99</p>
@@ -118,7 +118,7 @@ window.popupData = {
         <h2>Made by CyberStrength USA</h2>
     `,
     usedcpu: `
-        <img src="content/usedcpu.png">
+        <img src="../content/usedcpu.png">
         <h2><span class="used">[OPEN BOX]</span> AMD Ryzen 7 7800X3D</h2>
         <div class="price-group">
             <p class="currentPrice">$379.99</p>
@@ -171,7 +171,7 @@ window.popupData = {
         <h3>"And he fought 'til his blood ran through, well John Paul Jones was a fightin' man, a fightin' man was he" - Johnny Horton, JPJ</h3>
     `,
     oil: `
-        <img src="content/portable oil refinery.jpg">
+        <img src="../content/portable oil refinery.jpg">
         <h2>PearMax NTRPRISE&trade; Portable Oil Refinery</h2>
         <div class="price-group">
             <p class="currentPrice">$5999.99</p>
@@ -192,7 +192,7 @@ window.popupData = {
         <h3>Modded and Luxury-ized by Pears NTRPRISE&trade;.</h3>
     `,
     bulldozer: `
-        <img src="content/bulldozer.png">
+        <img src="../content/bulldozer.png">
         <h2>Legit, 100% Real Bulldozer</h2>
         <div class="price-group">
             <p class="currentPrice">$48.99</p>
@@ -203,7 +203,7 @@ window.popupData = {
         <h3>Sold in collaboration with Timu, 'Shop Like a Trillionaire'</h3>
     `,
     shovel: `
-        <img src="content/spoon.png">
+        <img src="../content/spoon.png">
         <h2>Tempered Steel Shovel</h2>
         <div class="price-group">
             <p class="currentPrice">$15.99</p>
@@ -225,7 +225,7 @@ window.popupData = {
         <h3>Approved by the FDA (Freddy's Dumpster of an Association)</h3>
     `,
     oxygenbus: `
-        <img src="content/oxygenbus.jpg">
+        <img src="../content/oxygenbus.jpg">
         <h2>OxygenBus O55</h2>
         <div class="price-group">
             <p class="currentPrice">$499.99</p>
@@ -235,7 +235,7 @@ window.popupData = {
         <h3>Proudly designed and made in Moldova by OxygenBus International</h3>
     `,
     takis: `
-        <img src="content/takis.png">
+        <img src="../content/takis.png">
         <h2>Takis</h2>
         <div class="price-group">
             <p class="currentPrice">$7.99</p>
@@ -246,7 +246,7 @@ window.popupData = {
         <h3>"i love these dipped in pork lard" - weird ass intern</h3>
     `,
     straw: `
-        <img src="content/pipe.png">
+        <img src="../content/pipe.png">
         <h2>Stainless Steel Straw</h2>
         <div class="price-group">
             <p class="currentPrice">$3.99</p>
@@ -257,7 +257,7 @@ window.popupData = {
         <h3>Sponsored by <em>Big Straw</em></h3>
     `,
     gun: `
-        <img src="content/gun.png">
+        <img src="../content/gun.png">
         <h2>PearMax ARSFT&trade; Taurus Raging Judge Airsoft Replica</h2>
         <div class="price-group">
             <p class="currentPrice">$599.99</p>
@@ -279,7 +279,7 @@ window.popupData = {
         <h3>Imported from Italy by PearMax VHCL&trade; International.</h3>
     `,
     roach: `
-        <img src="content/roach.png">
+        <img src="../content/roach.png">
         <h2>roach</h2>
         <div class="price-group">
             <p class="currentPrice">$0.29</p>
@@ -290,7 +290,7 @@ window.popupData = {
         <h3>ITS A ROACH!!!</h3>
     `,
     bike: `
-        <img src="content/bike.png">
+        <img src="../content/bike.png">
         <h2>Push Bike</h2>
         <div class="price-group">
             <p class="currentPrice">$1099.99</p>
