@@ -126,6 +126,10 @@ section {
     object-fit: contain;
 }
 
+.tall-header {
+    padding: 40px 0 40px 0;
+}
+
 #smaller {
     width: 300px;
     height: 300px;
@@ -467,6 +471,13 @@ section {
 
 .disclaimer {
     font-size: 8px;
+}
+
+/* [CONTACT AND ABOUT CONTENT] */
+.main {
+    width: 70%;
+    align-self: center;
+    text-align: left;
 }
 
 /* Footer */

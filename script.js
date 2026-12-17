@@ -11,9 +11,14 @@ function weekDay () {
   const today = new Date();
   const dayIndex = today.getDay();
   const dayName = weekdays[dayIndex];
-  document.getElementById('weekday').textContent = dayName;
-  if (dayName === "Tuesday") {
-    document.getElementById('special').textContent = "Tuesday.... have a sale i guess";
+  const weekdayElement = document.getElementById('weekday');
+  const specialElement = document.getElementById('special');
+
+  if (weekdayElement) {
+    weekdayElement.textContent = dayName;
+  }
+  if (specialElement && dayName === "Tuesday") {
+    specialElement.textContent = "Tuesday.... have a sale i guess";
   }
 }
 weekDay();
@@ -31,7 +36,16 @@ function showSlide(index) {
   });
 }
 
-showSlide(currentSlide);
+if (slides.length > 0) {
+  showSlide(currentSlide);
 
-document.getElementById("previous-slide").addEventListener("click", () => {showSlide(currentSlide - 1);});
-document.getElementById("next-slide").addEventListener("click", () => {showSlide(currentSlide + 1);});
+  const previousButton = document.getElementById("previous-slide");
+  const nextButton = document.getElementById("next-slide");
+
+  if (previousButton) {
+    previousButton.addEventListener("click", () => {showSlide(currentSlide - 1);});
+  }
+  if (nextButton) {
+    nextButton.addEventListener("click", () => {showSlide(currentSlide + 1);});
+  }
+}
