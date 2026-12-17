@@ -42,16 +42,16 @@ window.popupData = {
         <p class="disclaimer">PearMax ARSFT&trade; is not responsible for any injuries or felonies gained from usage of this product. Do not use it for illicit activities.</p>
         <h3>Please don't copyright strike me Taurus</h3>
     `,
-    blank: `
-        <img src="">
-        <h2></h2>
+    car: `
+        <img src="https://tse3.mm.bing.net/th/id/OIP.ZR6P0NvwGiDG3vQYV8bprwHaEr?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+        <h2>Luxury Sports Car</h2>
         <div class="price-group">
-            <p class="currentPrice">$</p>
-            <p class="oldPrice">$</p>
+            <p class="currentPrice">$80000</p>
+            <p class="oldPrice">$100000</p>
         </div>
-        <p class="description"></p>
-        <p class="disclaimer"></p>
-        <h3></h3>
+        <p class="description">This luxury sports car will blow you away! With new, sparkling red paint, this vehicle is sure to dazzle everyone you drive by! Expect stares of awe and shock at the sight of this beautiful vehicle! Steel frame, aluminum body panels, black interior plastics... truly the pinnacle of luxury. This is just like that yacht that we sell, in fact, it's of similar quality! Brand new, so there are no miles on the engine! And speaking of the engine, it's a super charged V8, with a 7 speed DCT. Michelin sport tires and brembo brakes included. Also comes with a mod kit for the adventurists.</p>
+        <p class="disclaimer">Insurance not included with purchase. Temp plates also not included.</p>
+        <h3>Imported from Italy by PearMax VHCL&trade; International.</h3>
     `,
     blank: `
         <img src="">
