@@ -386,6 +386,27 @@ section {
         height: auto;
     }
 
+    .header #smaller {
+        width: min(90%, 300px);
+        height: auto;
+    }
+
+    #popup {
+        box-sizing: border-box;
+        width: min(394px, calc(100vw - 32px));
+    }
+
+    #popup-content {
+        min-width: 0;
+        max-width: 100%;
+        overflow-wrap: anywhere;
+    }
+
+    .closeButton {
+        box-sizing: border-box;
+        max-width: 100%;
+    }
+
     .products {
         grid-template-columns: 1fr;
     }
