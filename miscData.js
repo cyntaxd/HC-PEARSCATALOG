@@ -64,15 +64,14 @@ window.popupData = {
         <p class="disclaimer">roach</p>
         <h3>ITS A ROACH!!!</h3>
     `,
-    blank: `
-        <img src="">
-        <h2></h2>
+    bike: `
+        <img src="content/bike.png">
+        <h2>Push Bike</h2>
         <div class="price-group">
-            <p class="currentPrice">$</p>
-            <p class="oldPrice">$</p>
+            <p class="currentPrice">$1099.99</p>
         </div>
-        <p class="description"></p>
-        <p class="disclaimer"></p>
-        <h3></h3>
+        <p class="description">This beginner friendly push bike is great for all ages, up to 4 years old. This bikes a toddler or young child basic motor skills and environmental perception. It can also teach them about engineering and stability at a young age, which they will need a lot. Bike may a little big for some users so ensure they can get on and use it properly beforehand. Not made for adults.</p>
+        <p class="disclaimer">Requires gas to operate (still a push bike though dont worry)</p>
+        <h3>'Based' off of a YZ450F, but not a YZ450F</h3>
     `
 }
