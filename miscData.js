@@ -5,7 +5,7 @@ window.popupData = {
         <div class="price-group">
             <p class="currentPrice">$499.99</p>
         </div>
-        <p class="description">The OxygenBus 055 is a budget dual engine commerical airliner manufactured by OxygenBus International. For passengers, there are 22 rows of seats, with two banks on either side. Each bank of seats consists of 3 columns. Passenger comparment walls are made of sanded-down expanding foam under an exterior layer of tinfoil. For the cockpit, there are two extra layers of paper before the foam. Parts for engines and landing gear come from multiple sources so they may be slightly mismatched. Runs off of JP-8 jet fuel or gasoline. </p>
+        <p class="description">The OxygenBus 055 is a budget dual engine commerical airliner manufactured by OxygenBus International. For passengers, there are 22 rows of seats, with two banks on either side. Each bank of seats consists of 3 columns. Passenger comparment walls are made of sanded-down expanding foam under an exterior layer of tinfoil. For the cockpit, there are two extra layers of paper before the foam. Parts for engines and landing gear come from multiple sources so they may be slightly mismatched. Runs off of JP-8 jet fuel or gasoline.</p>
         <p class="disclaimer">Oxygenbus and its subsidiaries are not responsible for airliner disintegration mid-flight or any catastrophic accidents.</p>
         <h3>Proudly designed and made in Moldova by OxygenBus International</h3>
     `,
@@ -20,16 +20,16 @@ window.popupData = {
         <p class="disclaimer">Up to 90% of this bag may be air</p>
         <h3>"i love these dipped in pork lard" - weird ass intern</h3>
     `,
-    blank: `
-        <img src="">
-        <h2></h2>
+    straw: `
+        <img src="content/pipe.png">
+        <h2>Stainless Steel Straw</h2>
         <div class="price-group">
-            <p class="currentPrice">$</p>
-            <p class="oldPrice">$</p>
+            <p class="currentPrice">$3.99</p>
+            <p class="oldPrice">$7.99</p>
         </div>
-        <p class="description"></p>
-        <p class="disclaimer"></p>
-        <h3></h3>
+        <p class="description">This is a large, high-flow metal straw. Perfect for conserving the environment and drinkers who want more liquid per sip. Made of stainless steel 304, the same material used for the inner sleeve of vacuum insulated water bottles and more. Alternate version available: galvanized and extra chrome plated. For budget friendlier options, consider buying our lead drinking straw (coming soon!). </p>
+        <p class="disclaimer">No returns will be issued over the size of the straw.</p>
+        <h3>Sponsored by <em>Big Straw</em></h3>
     `,
     blank: `
         <img src="">
