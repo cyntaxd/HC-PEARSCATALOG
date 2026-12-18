@@ -2,6 +2,8 @@
 
 Pears catalog is a mock storefront, made for purely satirical and reasons related to humor. Developed by the one and only, me.
 
+![screenshot](https://twisted.hackclub-assets.com/06e7911f-ae35-411f-8ede-4a6607ad28a6-295489/image.png)
+
 ## **Visit the site at:**
 https://pears.cyntax.me
 
