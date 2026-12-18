@@ -20,9 +20,7 @@ py -m http.server 8000
 ```
 
 ## **built with**
-VSCODE and Code OSS
-my two hands (and a keyboard)
+VSCODE, Code OSS, my two hands and a keyboard!
 
 ## **questions? or maybe something else?**
-email me at cyntaxd@outlook.com or cyntax.rar@gmail.com, I'll try to respond as soon as I can
-or check out my portfolio at https://cyntax.me (currently down, under construction!!!) or https://dpme.cyntax.me (legacy portfolio)
+email me at cyntaxd@outlook.com or cyntax.rar@gmail.com, I'll try to respond as soon as I can; or check out my portfolio at https://cyntax.me (currently down, under construction!!!) or https://dpme.cyntax.me (legacy portfolio)
